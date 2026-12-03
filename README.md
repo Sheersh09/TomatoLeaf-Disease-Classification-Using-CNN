@@ -1,4 +1,4 @@
-# Tomato Leaf Classifier — ML Deployment Project
+# Tomato Leaf Classifier — DL Deployment Project
 
 A trained CNN is only useful if people can run it. I’m using this project to take an existing TensorFlow model through the practical steps of deployment: a local inference service, a browser client, clear failure handling, tests, and eventually reproducible releases.
 
